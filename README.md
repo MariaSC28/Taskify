@@ -41,9 +41,6 @@
 Estudiante de *Desarrollo de Aplicaciones Web (DAW)*  
 📍 España  
 
-Puedes ver más proyectos en mi perfil de GitHub:  
-[https://github.com/TU_USUARIO](https://github.com/TU_USUARIO)
-
 ## Notas
 
 Este es mi **primer proyecto en Java**, creado con el objetivo de aprender de forma práctica.  
